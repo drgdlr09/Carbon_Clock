@@ -1,7 +1,7 @@
 # Carbon Clock
-**Track:** AI + Climate
-**Team:** Dilan Meswani
+
 **Demo Video:** https://youtu.be/kga1mEwQqTU?si=XsbIYaXkTQgH0r4Q
+**Live Demo:** https://drgdlr09-carbon-clock-app-1petay.streamlit.app/
 
 ## How to run the notebook
 The notebook's results are already saved in `Carbon_Clock.ipynb`. To rerun it yourself:
